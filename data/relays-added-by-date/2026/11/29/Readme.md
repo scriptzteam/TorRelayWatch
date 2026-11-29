@@ -1,0 +1,3 @@
+| Nickname |  Hashed Fingerprint	| Or Addresses | Contact | Running | Flags | Last Seen | First Seen | Last Restarted | Advertised Bandwidth | Platform | Version | Version Status | Recommended Version | Verified hostnames | Exit policy |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|a4mulasatyasya | F54EE8FCC453FF4ED83B28B6C8E8037C5C3A377B | ["185.146.234.144:9001","[2a06:1700:2:20c::a4:a6e1]:9001"] | such-egotism-sheep AT duck DOT com | true | Fast, Running, V2Dir, Valid | 2026-11-29 00:00:00 | 2026-11-29 00:00:00 | 2026-11-24 03:31:25 | 0 | Tor 0.4.9.17 on Linux | 0.4.9.17 | recommended | true | N/A | ["reject *:*"]|
